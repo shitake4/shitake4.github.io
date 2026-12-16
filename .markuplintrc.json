@@ -2,13 +2,15 @@
   "extends": ["markuplint:recommended-static-html"],
   "rules": {
     "require-datetime": false,
-    "ineffective-attr": false
+    "no-ineffective-attr": false,
+    "performance/head-element-order": false,
+    "code-styles/case-sensitive-attr-name": false
   },
   "nodeRules": [
     {
       "selector": ":where(head)",
       "rules": {
-        "required-element": false
+        "require-element": false
       }
     }
   ]
